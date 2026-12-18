@@ -1,0 +1,27 @@
+# Visual Studio 2010 local files
+*.sdf
+*.opensdf
+*.suo
+*.user
+ipch/
+
+# Build output (every configuration)
+[Dd]ebug/
+[Rr]elease/
+[Rr]elease_LTCG/
+[Pp]rofile/
+[Pp]rofile_FastCap/
+[Cc]ode[Aa]nalysis/
+*.xex
+*.pdb
+*.map
+*.obj
+*.ilk
+*.log
+*.tlog
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Visual Studio wizard notes (not part of the project)
+CooldownXbox360/ReadMe.txt

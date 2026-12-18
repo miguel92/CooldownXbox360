@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- ImageXex configuration for the CooldownXbox360 DashLaunch plugin. -->
+<xex>
+  <!-- System DLL: loaded into the system process, survives title changes. -->
+  <sysdll/>
+
+  <!-- Load address. ImageXex only accepts 0x80000000-0x81FFFFFF for system DLLs.
+       Without it ImageXex picks 0x80100000, which overlaps xboxkrnl.exe
+       (0x80040000-0x801F0000) and the plugin silently fails to load.
+       On 17559 xam.xex ends at 0x81C00000; 0x81C00000-0x82000000 was free. -->
+  <baseaddr addr="0x81D00000"/>
+
+  <format>
+    <compressed/>
+  </format>
+</xex>

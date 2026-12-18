@@ -20,8 +20,13 @@ ipch/
 *.log
 *.tlog
 
-# Claude Code local settings
-.claude/settings.local.json
+# Claude Code (local tooling and settings)
+.claude/
+
+# Files copied from a console: boot trace, log and DashLaunch settings
+*.boot.txt
+launch.ini
+launch.ini.bak
 
 # Visual Studio wizard notes (not part of the project)
 CooldownXbox360/ReadMe.txt
